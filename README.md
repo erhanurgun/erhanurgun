@@ -22,7 +22,7 @@ import {
 
 class Bio extends Developer {
     name     = 'Erhan ÜRGÜN';
-    email    = 'orizora@duck.com';
+    email    = 'erhan@orizora.com';
     role     = 'Mid. Full Stack Developer & AI Engineer';
     title    = 'Mid. Full Stack Developer | Freelancer';
     websites = [
