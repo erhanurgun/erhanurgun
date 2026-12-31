@@ -1,6 +1,6 @@
 <div id="message" align="center">
     <a href="https://git.io/typing-svg" target="_blank">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1000&random=false&width=780&separator=%3C&lines=Selamlar%2C+github+profilime+ho%C5%9Fgeldiniz...+%F0%9F%91%8B%3CBen+full+stack+bir+developer'%C4%B1m.%3C%C4%B0lgi+alan%C4%B1m+daha+%C3%A7ok+RESTful+API+geli%C5%9Ftirme+%C3%BCzerine!%3CS%C3%BCrekli+olarak+kendimi+bu+alanda+geli%C5%9Ftiriyorum...%3CFavorim;+Laravel+ve+AdonisJS+ile+RESTful+API+yazmak...%3CDaha+fazlas%C4%B1+i%C3%A7in+websitelerimi+ziyaret+edebilirsiniz..." alt="Typing SVG" />
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1000&random=false&width=780&separator=%3C&lines=Selamlar%2C+github+profilime+ho%C5%9Fgeldiniz...%3CBen+full+stack+bir+developer'%C4%B1m.%3C%C4%B0lgi+alan%C4%B1m+daha+%C3%A7ok+RESTful+API+geli%C5%9Ftirme+%C3%BCzerine!%3CS%C3%BCrekli+olarak+kendimi+bu+alanda+geli%C5%9Ftiriyorum...%3CFavorim;+Laravel+ve+AdonisJS+ile+RESTful+API+yazmak...%3CDaha+fazlas%C4%B1+i%C3%A7in+websitelerimi+ziyaret+edebilirsiniz..." alt="Typing SVG" />
     </a>
 </div>
 
@@ -10,7 +10,7 @@
   </a>
 </div>
 
-### :man_technologist: Hakkımda Kısaca
+### Hakkımda Kısaca
 
 ```js
 import Developer from 'Orizora';
@@ -22,20 +22,20 @@ import {
 
 class Bio extends Developer {
     name     = 'Erhan ÜRGÜN';
-    email    = 'erho@duck.com';
-    role     = 'Mid. Full Stack Developer';
+    email    = 'orizora@duck.com';
+    role     = 'Mid. Full Stack Developer & AI Engineer';
     title    = 'Mid. Full Stack Developer | Freelancer';
     websites = [
         { name: 'Portfolyo', url: 'https://erhanurgun.tr' },
         { name: 'Şirket', url: 'https://orizora.com' },
-        { name: 'Blog', url: 'https://erho.dev' },
-        { name: 'Tüm Bağlantılarım', url: 'https://erho.me' },
+        { name: 'Blog', url: 'https://blog.orizora.com' },
+        { name: 'Tüm Bağlantılarım', url: 'https://orizora.tr' },
         { name: 'LinkTree', url: 'https://linktr.ee/erhanurgun' }
     ];
     socials = [
-        { name: 'YouTube', url: 'https://youtube.com/@erhodev' },
+        { name: 'YouTube', url: 'https://youtube.com/@orizora' },
         { name: 'LinkedIn', url: 'https://linkedin.com/in/erhanurgun' },
-        { name: 'Instagram', url: 'https://instagram.com/erho.dev' },
+        { name: 'Instagram', url: 'https://instagram.com/orizora.tr' },
         { name: 'Twitter', url: 'https://twitter.com/erhanurgun' }
     ];
 }
@@ -63,21 +63,21 @@ class Skills extends Developer {
 export default () => new Developer(new Bio(), new Skills());
 ```
 
-### :fire: İstatistiklerim
+### İstatistiklerim
 
 <div id="github_stats" align="center">
 
 <!-- <img src="img/postspark.app/ss_github-stats.png" alt="Erhan ÜRGÜN's github Card - Badge"/> -->
 
-[![img1](https://github-readme-activity-graph.vercel.app/graph?username=erhanurgun&bg_color=0d1117&color=5bcdec&line=5bcdec&point=ffffff&area=true&hide_border=true)](https://erho.me)
+[![img1](https://github-readme-activity-graph.vercel.app/graph?username=erhanurgun&bg_color=0d1117&color=5bcdec&line=5bcdec&point=ffffff&area=true&hide_border=true)](https://orizora.tr)
 
-[![img2](https://raw.githubusercontent.com/erhanurgun/erhanurgun/output/github-contribution-grid-snake.svg)](https://erho.me)
+[![img2](https://raw.githubusercontent.com/erhanurgun/erhanurgun/output/github-contribution-grid-snake.svg)](https://orizora.tr)
 
-[![img3](https://api.roadmap.sh/v1-badge/wide/64e3040aced78d2935342aeb)](https://erho.me)
+[![img3](https://api.roadmap.sh/v1-badge/wide/64e3040aced78d2935342aeb)](https://orizora.tr)
 
 [![img4](https://leetcard.jacoblin.cool/erhanurgun?ext=activity)](https://leetcode.com/u/erhanurgun)
 
-[![img5](https://streak-stats.demolab.com?user=erhanurgun&theme=dark&locale=tr)](https://erho.me)
+[![img5](https://streak-stats.demolab.com?user=erhanurgun&theme=dark&locale=tr)](https://orizora.tr)
 
 <a href="https://app.daily.dev/erhanurgun" target="_blank">
   <img src="./devcard.svg" width="400" alt="Erhan ÜRGÜN's Dev Card"/>
@@ -109,7 +109,7 @@ export default () => new Developer(new Bio(), new Skills());
   <img src="https://www.codewars.com/users/erhanurgun/badges/large" alt="codewars badge large" />
 </a><br><br>
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=erhanurgun&layout=compact&theme=vision-friendly-dark)](https://erho.me)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=erhanurgun&layout=compact&theme=vision-friendly-dark)](https://orizora.tr)
 
 <a href="https://leetcode.com/erhanurgun" target="_blank">
   <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&labelColor=black&color=%23ffa116&label=Solved&query=solvedOverTotal&url=https%3A%2F%2Fbadge.xyli.tech/%2Fapi%2Fusers%2Ferhanurgun&logo=leetcode&logoColor=yellow" alt="leetcode badge large" />
@@ -140,5 +140,5 @@ export default () => new Developer(new Bio(), new Skills());
 <div id="badges">
   + Hakkımdaki detaylar zamanla güncellenecektir...
   <br>
-  + Daha fazla bilgi için <a href="https://erho.me" target="_blank" title="Links">erho.me</a>'den bütün bağlantılarıma ulaşabilirsiniz...
+  + Daha fazla bilgi için <a href="https://orizora.tr" target="_blank" title="Links">orizora.tr</a>'den bütün bağlantılarıma ulaşabilirsiniz...
 </div>
